@@ -310,5 +310,18 @@
     "vocabulary_drift": 0.0818,
     "drift_flag": false,
     "total_labeled": 960
+  },
+  {
+    "timestamp": "2026-12-15T04:18:41Z",
+    "batch_size": 40,
+    "positive_rate": 0.75,
+    "can_train": true,
+    "challenger_agreement": 0.875,
+    "champion_agreement": 0.875,
+    "promoted": true,
+    "agreement_drift": -0.04,
+    "vocabulary_drift": 0.121,
+    "drift_flag": false,
+    "total_labeled": 1000
   }
 ]

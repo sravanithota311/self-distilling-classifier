@@ -1,9 +1,9 @@
-# Retrain report — 2026-12-15T04:18:41Z
+# Retrain report — 2026-12-16T03:21:43Z
 
 - New batch: 40 papers
-- Positive rate (teacher): 75%
+- Positive rate (teacher): 68%
 - Challenger agreement: 87.5%
-- Champion agreement: 87.5%
+- Champion agreement: 85.0%
 - Decision: **promoted**
-- Agreement drift vs recent avg: -0.040
-- New-vocabulary rate: 12%
+- Agreement drift vs recent avg: -0.045
+- New-vocabulary rate: 8%
